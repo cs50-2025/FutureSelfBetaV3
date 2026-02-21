@@ -1,0 +1,5 @@
+{
+  "name": "FutureSelf",
+  "description": "A behavioral trajectory simulator that gamifies daily habits and uses AI to project their long-term impact.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
